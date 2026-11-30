@@ -46,7 +46,7 @@ export class DefaultDescriptionProvider extends SportDescriptionProviderABC {
 
 export class DistanceDescriptionProvider extends SportDescriptionProviderABC {
   get_supported_sports(): string[] {
-    return ['jogging', 'cycling'];
+    return ['jogging', 'cycling', 'walking'];
   }
 
   get_description(computedValue: number, sport: string): string | undefined {

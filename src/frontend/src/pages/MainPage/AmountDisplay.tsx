@@ -251,7 +251,7 @@ export function getDisplayComponent(
   /**
    * Returns the appropriate display component for a sport kind.
    * - time-based sports return `TimeDisplay` (plank, workout)
-   * - distance-based sports return `DistanceDisplay` (jogging, cycling)
+   * - distance-based sports return `DistanceDisplay` (jogging, cycling, walking)
    * - other sports return `NumberDisplay` (counts/reps)
    */
   switch (sport) {
@@ -260,6 +260,7 @@ export function getDisplayComponent(
       return TimeDisplay;
     case 'jogging':
     case 'cycling':
+    case 'walking':
       return DistanceDisplay;
     default:
       return NumberDisplay;

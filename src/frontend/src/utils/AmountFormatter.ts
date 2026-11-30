@@ -121,11 +121,11 @@ export class AmountFormatter {
  */
 /**
  * Default shared formatter used across the app.
- * - Treats 'jogging' and 'cycling' as distance sports and enables
+ * - Treats 'jogging', 'cycling' and 'walking' as distance sports and enables
  *   compact K formatting for large counts.
  * @type {AmountFormatter}
  */
 export const defaultAmountFormatter = new AmountFormatter.Builder()
-  .addDistance('jogging', 'cycling')
+  .addDistance('jogging', 'cycling', 'walking')
   .setCountKDefault(true)
   .build();

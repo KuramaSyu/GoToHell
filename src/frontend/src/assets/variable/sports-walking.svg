@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 543.25 448.74">
+  <defs>
+    <style>
+      .body {
+        fill: none;
+        stroke:currentColor;
+        stroke-width: 15px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-miterlimit: 10;
+      }
+
+      .ground {
+        fill: none;
+        stroke:currentColor;
+        stroke-width: 5px;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+      }
+    </style>
+  </defs>
+  <circle class="body" cx="272" cy="58" r="46.65"/>
+  <line class="ground" x1="2.5" y1="446.24" x2="540.75" y2="446.24"/>
+  <path class="body" d="M272,102 L252,250 L240,330 L210,439"/>
+  <path class="body" d="M252,250 L298,325 L330,439"/>
+  <path class="body" d="M264,158 L230,200 L215,255"/>
+  <path class="body" d="M280,158 L320,195 L355,215"/>
+</svg>

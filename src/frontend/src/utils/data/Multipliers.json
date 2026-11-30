@@ -12,7 +12,8 @@
     "glute_bridges": 5.5,
     "jogging": 15,
     "workout": 20,
-    "cycling": 50
+    "cycling": 50,
+    "walking": 30
   },
   "games": {
     "overwatch": 1,
